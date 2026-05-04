@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Models\propriete;
 use Illuminate\Http\Request;
 
 class ProprieteController extends Controller
@@ -12,7 +13,9 @@ class ProprieteController extends Controller
      */
     public function index()
     {
-        //
+        return view('admin.propriete.index',['proprietes' => Propriete::all()
+
+        ]);
     }
 
     /**
