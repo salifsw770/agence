@@ -25,14 +25,14 @@ class ProprieteFormRequest extends FormRequest
         return [
             'titre' => ['required','min:8'],
             'description' => ['required','min:10'],
-            'superficie' => ['required','min:10'],
+            'superfecie' => ['required','integer','min:10'],
             'chambre' => ['required','integer','min:1'],
             'etage' => ['required','integer','min:0'],
             'piece' => ['required','integer','min:0'],
             'prix'  => [ 'required','integer','min:0'],
             'ville'  => [ 'required','min:4'],
-            'adresse'  => [ 'required','integer','min:2'],
-            'code_postal'  => [ 'required','integer','min:8'],
+            'adresse'  => [ 'required','min:2'],
+            'code_postal'  => [ 'required','min:3'],
             'vendu'  => [ 'required','boolean'],
 
         ];
